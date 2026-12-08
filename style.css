@@ -108,6 +108,15 @@ section { padding-block: clamp(2.5rem, 7vw, 4.5rem); }
   text-align: center;
 }
 .hero p { margin-inline: auto; font-size: 1.2rem; color: var(--muted); }
+.hero-image-link {
+  display: block;
+  width: min(100%, 20rem);
+  margin: 2rem auto;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.hero-image-link img { display: block; width: 100%; }
 
 .button {
   display: inline-block;
